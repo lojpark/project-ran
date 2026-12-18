@@ -1,0 +1,2343 @@
+/* Shared palette for the album and its keepsake sections. */
+:root {
+  --color-white: #FFFFFF;
+  --color-offwhite: #F7F5F0;
+  --color-cream: #F3EAE0;
+  --color-line: #E8E2D8;
+  --color-accent: #B87D5B;
+  --color-text: #1F1F1F;
+  --color-muted: #6E6A63;
+  --album-photo-radius: 14px;
+  --album-photo-ratio: 1170 / 1905;
+  --bg: var(--color-white);
+  --bg2: var(--color-offwhite);
+  --card: var(--color-white);
+  --cardBorder: var(--color-line);
+  --text: var(--color-text);
+  --muted: var(--color-muted);
+  --shadow: 0 18px 55px rgba(31, 31, 31, 0.08);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial,
+    'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-white);
+  color: var(--text);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  color: inherit;
+}
+
+.page {
+  width: 100%;
+  margin: 0 auto;
+}
+
+.page main {
+  min-width: 0;
+  padding-top: clamp(20px, 3vw, 48px);
+}
+
+.siteFooter {
+  background: var(--color-text);
+  color: var(--color-line);
+}
+
+.siteFooterInner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: min(1700px, calc(100% - 2 * clamp(20px, 4vw, 64px)));
+  min-height: 104px;
+  margin: 0 auto;
+  padding-block: 28px;
+  font-size: 13px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+.siteCopyright {
+  margin: 0;
+}
+
+.siteFooterLinks {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.siteFooterLinks li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.siteFooterLinks li + li::before {
+  content: '·';
+  color: var(--color-muted);
+}
+
+.siteFooterLinks a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  text-decoration: none;
+}
+
+.siteFooterLinks a:hover {
+  color: var(--color-white);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.siteFooterLinks a:focus-visible {
+  outline: 2px solid var(--color-cream);
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+
+@media (max-width: 639px) {
+  .siteFooterInner {
+    gap: 10px;
+    padding-block: 24px;
+    font-size: 12px;
+  }
+}
+
+.siteHeader {
+  width: 100%;
+  border-bottom: 1px solid var(--color-line);
+  background: var(--color-white);
+}
+
+.siteHeaderInner {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  width: min(1700px, calc(100% - 2 * clamp(20px, 4vw, 64px)));
+  min-height: 84px;
+  margin: 0 auto;
+  padding-block: 14px;
+}
+
+.siteBrand {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.16em;
+  flex-shrink: 0;
+  color: var(--color-text);
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(18px, 1.5vw, 24px);
+  font-weight: 400;
+  line-height: 1.3;
+  letter-spacing: 0.025em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.siteBrand span {
+  font-weight: 400;
+}
+
+.siteNav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.siteNav a,
+.siteNav button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 9px 20px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--color-text);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.siteNav a[aria-current="page"],
+.siteNav button[aria-current="page"] {
+  background: var(--color-cream);
+}
+
+.siteNav button:hover {
+  background: var(--color-cream);
+}
+
+.siteSearch,
+.sitePanelClose {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  padding: 8px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--color-text);
+  cursor: pointer;
+}
+
+.siteSearch svg {
+  width: 24px;
+  height: 24px;
+}
+
+.siteHeader a:focus-visible,
+.siteHeader button:focus-visible,
+.sitePanel :focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+.sitePanel {
+  width: min(680px, calc(100% - 32px));
+  max-height: 80svh;
+  padding: 24px;
+  border: 1px solid var(--color-line);
+  border-radius: 20px;
+  color: var(--color-text);
+  background: var(--color-white);
+  box-shadow: 0 24px 80px rgba(31, 31, 31, 0.14);
+}
+
+.sitePanel::backdrop {
+  background: rgba(31, 31, 31, 0.28);
+  backdrop-filter: blur(4px);
+}
+
+.sitePanelHeading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.sitePanelHeading h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.sitePanelClose {
+  font-size: 28px;
+}
+
+.siteAboutText {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 14px;
+  line-height: 1.9;
+  word-break: keep-all;
+}
+
+.siteSearchInput {
+  width: 100%;
+  min-height: 44px;
+  margin-bottom: 16px;
+  padding: 12px;
+  border: 1px solid var(--color-line);
+  border-radius: 8px;
+  font: inherit;
+  font-size: 14px;
+}
+
+.siteArchiveList {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.siteArchiveItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid var(--color-line);
+  border-radius: 10px;
+  background: var(--color-white);
+  text-decoration: none;
+}
+
+.siteArchiveItem:hover {
+  background: var(--color-cream);
+}
+
+.siteArchiveItem img {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.siteArchiveCopy {
+  min-width: 0;
+}
+
+.siteArchiveCopy strong,
+.siteArchiveCopy > span {
+  display: block;
+}
+
+.siteArchiveCopy strong {
+  font-size: 13px;
+}
+
+.siteArchiveCopy > span {
+  margin-top: 4px;
+  color: var(--color-muted);
+  font-size: 11px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.siteArchiveListMonths {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.siteSearchEmpty {
+  margin: 24px 0;
+  color: var(--color-muted);
+  font-size: 14px;
+  text-align: center;
+}
+
+@media (max-width: 767px) {
+  .siteHeaderInner {
+    display: grid;
+    grid-template-areas: 'brand brand brand' '. navigation search';
+    grid-template-columns: 40px minmax(0, 1fr) 40px;
+    gap: 14px 4px;
+    width: calc(100% - 24px);
+    padding-block: 18px 14px;
+  }
+
+  .siteBrand {
+    grid-area: brand;
+    justify-self: center;
+    font-size: 19px;
+  }
+
+  .siteSearch {
+    grid-area: search;
+  }
+
+  .siteNav {
+    grid-area: navigation;
+    justify-content: center;
+    gap: 0;
+    margin-left: 0;
+  }
+
+  .siteNav a,
+  .siteNav button {
+    padding: 8px 6px;
+    font-size: 13px;
+  }
+
+  .sitePanel {
+    padding: 18px;
+  }
+
+  .siteArchiveList {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .siteArchiveListMonths {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--cardBorder);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.carouselWrap {
+  width: 100%;
+  /* Contain offscreen loop slides while reserving room for scaled frames. */
+  overflow: hidden;
+  padding: 16px 12px 8px;
+}
+
+.carousel.swiper {
+  width: min(440px, 100%);
+  margin: 0 auto;
+  padding: 8px 12px;
+  overflow: hidden;
+  --activeScale: 1;
+  --activeExtraHeight: 0px;
+}
+
+.carouselSlide {
+  z-index: 0;
+  padding: 0;
+  margin: 0;
+}
+
+.carouselFrame {
+  position: relative;
+  container-type: inline-size;
+  isolation: isolate;
+  border-radius: var(--album-photo-radius);
+  overflow: hidden;
+  border: 1px solid var(--cardBorder);
+  background: transparent;
+  box-shadow: none;
+  aspect-ratio: var(--album-photo-ratio);
+  width: 100%;
+  margin: 0 auto;
+  transform-origin: center top;
+  transform: scale(1);
+  transition: transform 220ms ease;
+}
+
+.carouselFrameShift {
+  --shiftPx: 0px;
+  transform: translateX(var(--shiftPx));
+}
+
+.carouselFrame::after {
+  content: '';
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  background: rgba(31, 31, 31, 0.55);
+  opacity: 1;
+  transition: opacity 220ms ease;
+  pointer-events: none;
+}
+
+.carouselImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transform: none;
+}
+
+/* Keep the photo, bottom gradient, and editable HTML copy on separate layers. */
+.carouselFrameWithCaption::before {
+  content: '';
+  position: absolute;
+  z-index: 0;
+  inset: 30% 0 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(31, 31, 31, 0) 0%,
+    rgba(31, 31, 31, 0.18) 28%,
+    rgba(31, 31, 31, 0.65) 65%,
+    rgba(31, 31, 31, 0.94) 100%
+  );
+  pointer-events: none;
+}
+
+.carouselCaption {
+  --captionRuleWidth: 7.5cqi;
+  position: absolute;
+  z-index: 1;
+  inset-inline: 0;
+  bottom: 0;
+  padding: 7% 6% 11%;
+  color: var(--captionTextColor, var(--color-white));
+  text-align: left;
+  line-height: 1.4;
+  text-shadow: 0 1px 8px rgba(31, 31, 31, 0.2);
+}
+
+.carouselCaption p,
+.carouselCaption h2 {
+  margin: 0;
+}
+
+.carouselCaptionEyebrow {
+  width: var(--captionRuleWidth);
+  padding-bottom: 0.16em;
+  border-bottom: 1px solid var(--captionRuleColor, var(--color-line));
+  color: var(--captionAccentColor, var(--color-cream));
+  font-size: clamp(16px, 6cqi, 28px);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.carouselCaption .carouselCaptionTitle {
+  margin-top: 0.15em;
+  color: var(--captionTitleColor, var(--color-white));
+  font-size: clamp(26px, 11cqi, 52px);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  overflow-wrap: anywhere;
+}
+
+.carouselCaption .carouselCaptionSubtitle {
+  margin-top: 0.65em;
+  color: var(--captionAccentColor, var(--color-cream));
+  font-size: clamp(12px, 3.6cqi, 17px);
+  overflow-wrap: anywhere;
+}
+
+.carouselCaption .carouselCaptionDescription {
+  margin-top: 1.3em;
+  font-size: clamp(12px, 3.5cqi, 16px);
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.carouselCaptionDescription::before {
+  content: '';
+  display: block;
+  width: var(--captionRuleWidth);
+  height: 1px;
+  margin-bottom: 0.8em;
+  background: var(--captionRuleColor, var(--color-line));
+}
+
+/* Center slide emphasis */
+.carousel .swiper-slide-active {
+  z-index: 2;
+}
+
+.carousel .swiper-slide-prev,
+.carousel .swiper-slide-next {
+  z-index: 1;
+}
+
+.carousel .swiper-slide-active .carouselFrame {
+  width: 100%;
+  transform: scale(var(--activeScale));
+  transition: transform 220ms ease;
+  will-change: transform;
+}
+
+.carousel .swiper-slide-prev .carouselFrame,
+.carousel .swiper-slide-next .carouselFrame {
+  width: 100%;
+  transform: scale(1);
+  transition: transform 220ms ease;
+  will-change: transform;
+}
+
+
+.carousel .swiper-slide-active .carouselFrame::after {
+  opacity: 0;
+}
+
+/* (rollback) active slide grows by scaling the frame */
+
+/* Navigation buttons */
+.carousel .swiper-button-prev,
+.carousel .swiper-button-next {
+  color: var(--text);
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  background: rgba(31, 31, 31, 0.35);
+  border: 1px solid var(--cardBorder);
+  backdrop-filter: blur(8px);
+}
+
+.carousel .swiper-button-prev::after,
+.carousel .swiper-button-next::after {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* Pagination dots */
+.carousel.swiper .swiper-pagination {
+  position: relative;
+  inset: auto;
+  display: flex;
+  justify-content: center;
+  margin-top: calc(var(--activeExtraHeight) + 16px);
+}
+
+.carousel.swiper .swiper-pagination .swiper-pagination-bullet {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 32px;
+  margin: 0;
+  background: transparent;
+  opacity: 1;
+}
+
+.carousel .swiper-pagination-bullet {
+  flex-shrink: 1;
+}
+
+.carousel .swiper-pagination-bullet::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-line);
+}
+
+.carousel .swiper-pagination-bullet-active::before {
+  background: var(--color-accent);
+}
+
+.carousel .swiper-pagination-bullet:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: -2px;
+}
+
+.section {
+  margin-top: 18px;
+  padding: 16px;
+}
+
+@media (min-width: 768px) {
+  .carousel.swiper {
+    width: min(2400px, 100%);
+    overflow: visible;
+    --activeScale: 1.18;
+  }
+  .section {
+    padding: 18px 18px 22px;
+  }
+  .carouselWrap {
+    padding: 18px 16px 10px;
+  }
+}
+
+/* Monthly details share the main carousel's photo card proportions and corners. */
+.monthlyStory {
+  --storySidePadding: 4px;
+  --storyControlGap: 24px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: var(--storyControlGap);
+  width: min(2400px, 100%);
+  min-height: 202px;
+  margin: 12px auto;
+  padding: 12px var(--storySidePadding);
+  background: var(--color-white);
+  color: var(--color-text);
+}
+
+.monthlyStoryContent {
+  display: grid;
+  flex: 1;
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr) clamp(260px, 24vw, 360px);
+  align-items: center;
+  gap: 28px;
+  animation: monthlyStoryReveal 240ms ease-out both;
+}
+
+.monthlyStory[data-photo-count="0"] .monthlyStoryContent {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.monthlyStoryCopy {
+  min-width: 0;
+  text-align: right;
+}
+
+.monthlyStoryMonth {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+  margin: 0 0 8px;
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+
+.monthlyStoryNumber {
+  padding-bottom: 3px;
+  border-bottom: 1px solid var(--color-line);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.monthlyStoryMemo {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 12px;
+  line-height: 1.7;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.monthlyStoryAlbumLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 32px;
+  margin-top: 5px;
+  color: var(--color-text);
+  font-size: 11px;
+  text-decoration: none;
+}
+
+.monthlyStoryAlbumLink svg { width: 14px; height: 14px; }
+.monthlyStoryAlbumLink:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.monthlyStoryPhotos {
+  --storyPhotoGap: 16px;
+  --visible-photo-count: var(--story-photo-count);
+  display: grid;
+  grid-template-columns: repeat(var(--visible-photo-count), minmax(0, 1fr));
+  align-items: center;
+  gap: var(--storyPhotoGap);
+  width: 100%;
+  max-width: calc(var(--visible-photo-count) * 104px + (var(--visible-photo-count) - 1) * var(--storyPhotoGap));
+  min-height: 178px;
+}
+
+.monthlyStoryPhoto {
+  min-width: 0;
+  margin: 0;
+  border: 1px solid var(--color-line);
+  border-radius: var(--album-photo-radius);
+  overflow: hidden;
+  background: var(--color-offwhite);
+}
+
+.monthlyStoryPhotoLink {
+  position: relative;
+  display: block;
+  color: var(--color-white);
+  text-decoration: none;
+  cursor: zoom-in;
+}
+
+.monthlyStoryPhotoLink::after {
+  content: '';
+  position: absolute;
+  inset: 55% 0 0;
+  background: linear-gradient(to bottom, rgba(31, 31, 31, 0), rgba(31, 31, 31, 0.5));
+  pointer-events: none;
+}
+
+.monthlyStoryPhotoWindow {
+  display: block;
+  aspect-ratio: var(--album-photo-ratio);
+  overflow: hidden;
+  background: var(--color-offwhite);
+}
+
+.monthlyStoryPhoto img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 180ms ease;
+}
+
+.monthlyStoryPhotoIndex {
+  position: absolute;
+  z-index: 1;
+  bottom: 10px;
+  left: 10px;
+  display: block;
+  padding-bottom: 2px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+  font-size: 10px;
+  font-weight: 400;
+  line-height: 1.2;
+  text-shadow: 0 1px 4px rgba(31, 31, 31, 0.25);
+  font-variant-numeric: tabular-nums;
+}
+
+.monthlyStoryPhotoLink:hover img { transform: scale(1.035); }
+
+.monthlyStoryVideoBadge {
+  position: absolute;
+  z-index: 1;
+  top: 8px;
+  right: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 4px 6px;
+  border-radius: 6px;
+  background: rgba(31, 31, 31, 0.65);
+  color: var(--color-white);
+  font-size: 10px;
+  line-height: 1.2;
+}
+
+.monthlyStoryVideoBadge svg { width: 12px; height: 12px; }
+
+.monthlyStoryPhotoLink:focus-visible,
+.monthlyStoryAlbumLink:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+
+.monthlyStoryPhotoLink:focus-visible {
+  outline-offset: -4px;
+  border-radius: var(--album-photo-radius);
+}
+
+.monthlyStoryNav { display: flex; flex-shrink: 0; gap: 8px; }
+.monthlyStoryNav button {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 1px solid var(--color-line);
+  border-radius: var(--album-photo-radius);
+  background: var(--color-white);
+  color: var(--color-text);
+  cursor: pointer;
+}
+.monthlyStoryNav button:hover { background: var(--color-cream); }
+.monthlyStoryNav button:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}
+.monthlyStoryNav svg { width: 18px; height: 18px; }
+
+.storyAnnouncement {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@keyframes monthlyStoryReveal {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .monthlyStoryManyPhotos .monthlyStoryContent {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+  .monthlyStoryManyPhotos .monthlyStoryCopy {
+    width: calc(100% - 88px - var(--storyControlGap));
+  }
+  .monthlyStoryManyPhotos .monthlyStoryNav {
+    position: absolute;
+    right: var(--storySidePadding);
+    bottom: 12px;
+  }
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+  .monthlyStoryContent {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+  .monthlyStoryCopy {
+    width: calc(100% - 88px - var(--storyControlGap));
+  }
+  .monthlyStoryNav {
+    position: absolute;
+    right: var(--storySidePadding);
+    bottom: 12px;
+  }
+}
+@media (max-width: 767px) {
+  .monthlyStory {
+    --storySidePadding: 12px;
+    --storyControlGap: 14px;
+    flex-direction: column;
+    margin-top: 12px;
+    padding-block: 20px;
+  }
+  .monthlyStoryContent {
+    flex: none;
+    width: 100%;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+  .monthlyStoryPhotos {
+    --visible-photo-count: var(--story-mobile-photo-count);
+    margin-inline: auto;
+  }
+  .monthlyStoryPhoto:nth-child(n + 4) { display: none; }
+  .monthlyStoryCopy { padding: 0; text-align: center; }
+  .monthlyStory[data-photo-count="0"] .monthlyStoryCopy { grid-column: auto; }
+  .monthlyStoryMonth { align-items: center; font-size: 24px; }
+  .monthlyStoryNumber { font-size: 15px; }
+  .monthlyStoryNav { position: static; align-self: center; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .monthlyStoryContent { animation: none; }
+  .monthlyStoryPhoto img { transition: none; }
+}
+
+/* Monthly albums keep the original photos uncropped. */
+.albumPage {
+  width: min(1160px, 100%);
+  margin: 0 auto;
+  padding: 28px 28px 48px;
+  color: var(--color-text);
+}
+
+.albumTopbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--color-line);
+}
+
+.albumBack {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  font-size: 13px;
+  color: var(--color-muted);
+  text-decoration: none;
+}
+
+.albumBack svg {
+  width: 20px;
+  height: 20px;
+}
+
+.albumBack:hover,
+.albumPhoto figcaption a:hover {
+  color: var(--color-text);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.albumPage a:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 4px;
+  border-radius: 3px;
+}
+
+.albumCount,
+.albumEyebrow {
+  color: var(--color-muted);
+  font-size: 12px;
+}
+
+.albumHeader {
+  padding: 44px 0 32px;
+  text-align: center;
+}
+
+.albumEyebrow {
+  margin: 0 0 12px;
+  letter-spacing: 0.1em;
+}
+
+.albumHeader h1 {
+  margin: 0;
+  font-size: clamp(28px, 5vw, 52px);
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+}
+
+.albumHeader h1 span {
+  margin-right: 8px;
+  color: var(--color-accent);
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: 400;
+}
+
+.albumSubtitle {
+  margin: 14px 0 0;
+  color: var(--color-muted);
+  font-size: clamp(13px, 2vw, 16px);
+}
+
+.albumMemo {
+  max-width: 55ch;
+  margin: 12px auto 0;
+  color: var(--color-muted);
+  font-size: 14px;
+  line-height: 1.8;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.albumMonthNav {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 8px;
+  width: min(840px, 100%);
+  margin: 0 auto 32px;
+}
+
+.albumMonthNav > a {
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  border: 1px solid var(--color-line);
+  border-radius: 8px;
+  background: var(--color-white);
+  color: var(--color-muted);
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.albumMonthNav > a:hover {
+  background: var(--color-cream);
+}
+
+.albumMonthNav > a[aria-current="page"] {
+  border-color: var(--color-accent);
+  background: var(--color-accent);
+  color: var(--color-text);
+  font-weight: 700;
+}
+
+.albumMonthNavBottom {
+  margin-top: 36px;
+  margin-bottom: 0;
+}
+
+.albumGrid {
+  --albumRowHeight: 300px;
+  --albumMaxPhotoHeight: 540px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 28px;
+}
+
+.albumPhoto {
+  /* Proportional widths keep mixed portrait/landscape photos level in each row. */
+  flex: var(--photoRatio) 1 calc(var(--photoRatio) * var(--albumRowHeight) + 26px);
+  max-width: min(100%, calc(var(--photoRatio) * var(--albumMaxPhotoHeight) + 26px));
+  min-width: 0;
+  margin: 0;
+  padding: 12px 12px 0;
+  border: 1px solid var(--color-line);
+  border-radius: 8px;
+  background: var(--color-white);
+  box-shadow: 0 6px 24px rgba(31, 31, 31, 0.04);
+}
+
+.albumPhotoImage {
+  aspect-ratio: var(--photoRatio);
+  overflow: hidden;
+  border-radius: 3px;
+  background: var(--color-offwhite);
+}
+
+.albumPhoto img,
+.albumPhoto video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.albumPhotoFeatured {
+  width: min(100%, calc(var(--photoRatio) * min(70svh, 800px) + 26px));
+  max-width: 100%;
+  margin: 0 auto 32px;
+}
+
+.albumPhoto figcaption {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  min-height: 50px;
+  color: var(--color-muted);
+  font-size: 12px;
+}
+
+.albumPhotoTotal {
+  color: var(--color-muted);
+}
+
+.albumPhoto figcaption a {
+  padding-block: 14px;
+  text-decoration: none;
+}
+
+.albumFooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-top: 40px;
+  padding: 20px 24px;
+  border-radius: 12px;
+  background: var(--color-text);
+  border-top: 1px solid var(--color-line);
+  color: var(--color-cream);
+  font-size: 12px;
+}
+
+.albumFooter .albumBack {
+  color: var(--color-white);
+}
+
+.albumNotFound {
+  padding-block: 100px;
+  text-align: center;
+}
+
+@media (max-width: 767px) {
+  .albumPage {
+    padding: 16px 16px 32px;
+  }
+
+  .albumMonthNav {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+
+  .albumTopbar {
+    padding-bottom: 12px;
+  }
+
+  .albumHeader {
+    padding: 28px 0 24px;
+  }
+
+  .albumGrid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .albumPhoto {
+    width: 100%;
+    max-width: 100%;
+    padding: 8px 8px 0;
+  }
+
+  .albumPhotoFeatured {
+    width: min(100%, calc(var(--photoRatio) * 75svh + 18px));
+    margin-bottom: 24px;
+  }
+
+  .albumFooter {
+    flex-direction: column;
+    margin-top: 28px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 479px) {
+  .albumMonthNav {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.milestones {
+  margin-top: clamp(48px, 5vw, 80px);
+  padding-block: 56px 64px;
+  border-top: 1px solid var(--color-line);
+  overflow: hidden;
+  background: var(--color-offwhite);
+  scroll-margin-top: 24px;
+}
+
+.babyAlbum {
+  position: relative;
+  margin-top: clamp(40px, 5vw, 72px);
+  padding-block: 52px 40px;
+  border-top: 1px solid var(--color-line);
+  background: var(--color-offwhite);
+  scroll-margin-top: 24px;
+}
+
+.babyAlbumInner {
+  width: min(1600px, calc(100% - 2 * clamp(24px, 4vw, 64px)));
+  margin: 0 auto;
+}
+
+.babyAlbumHeader {
+  text-align: center;
+}
+
+.babyAlbumHeader h2 {
+  margin: 0;
+  color: var(--color-text);
+  font-size: clamp(20px, 2.2vw, 30px);
+  font-weight: 650;
+  line-height: 1.4;
+  letter-spacing: 0.025em;
+}
+
+.babyAlbumHeader p {
+  margin: 8px 0 0;
+  color: var(--color-muted);
+  font-size: 14px;
+  line-height: 1.7;
+  word-break: keep-all;
+}
+
+.babyPhotoGrid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px;
+  margin: 36px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.babyPhotoCard {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  gap: 14px;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid var(--color-line);
+  border-radius: 14px;
+  background: var(--color-white);
+}
+
+.babyPhotoTile {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  aspect-ratio: 1;
+  overflow: hidden;
+  padding: 0;
+  border: 1px solid var(--color-line);
+  border-radius: 9px;
+  background: var(--color-cream);
+  color: var(--color-muted);
+  cursor: pointer;
+}
+
+.babyPhotoTile:hover {
+  border-color: var(--color-accent);
+}
+
+.babyPhotoTile:disabled {
+  cursor: wait;
+}
+
+.babyPhotoFilled {
+  background: var(--color-text);
+  cursor: zoom-in;
+}
+
+.babyPhotoTile img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.babyPhotoDetails {
+  min-width: 0;
+  padding: 0 2px 2px;
+}
+
+.babyPhotoDetails h3 {
+  margin: 0;
+  color: var(--color-text);
+  font-size: 18px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.4;
+}
+
+.babyPhotoDetails p {
+  margin: 4px 0 0;
+  color: var(--color-muted);
+  font-size: 13px;
+  line-height: 1.6;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.babyPhotoPlaceholder {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  color: var(--color-muted);
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.babyPhotoPlaceholder svg {
+  width: 36px;
+  height: 36px;
+  color: var(--color-accent);
+}
+
+.babyPhotoFooter {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4px;
+  min-height: 30px;
+  margin-top: 5px;
+  color: var(--color-muted);
+  font-size: 12px;
+}
+
+.babyPhotoActions {
+  display: flex;
+}
+
+.babyPhotoActions button {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 32px;
+  padding: 6px;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: var(--color-muted);
+  cursor: pointer;
+}
+
+.babyPhotoActions button:hover {
+  background: var(--color-cream);
+}
+
+.babyPhotoActions button:disabled {
+  opacity: 0.4;
+  cursor: wait;
+}
+
+.babyPhotoActions svg {
+  width: 18px;
+  height: 18px;
+}
+
+.babyStorageNote {
+  margin: 14px 0 0;
+  color: var(--color-muted);
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.babyAlbumError {
+  color: var(--color-text);
+  padding: 10px 12px;
+  border-left: 3px solid var(--color-accent);
+  background: var(--color-cream);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.babyFileInput {
+  display: none;
+}
+
+.babyPhotoViewer {
+  width: min(920px, calc(100% - 28px));
+  max-height: 90svh;
+  padding: 16px;
+  border: 1px solid var(--color-line);
+  border-radius: 16px;
+  background: var(--color-white);
+  color: var(--color-muted);
+}
+
+.babyPhotoViewer::backdrop {
+  background: rgba(31, 31, 31, 0.65);
+  backdrop-filter: blur(4px);
+}
+
+.babyPhotoViewer header,
+.babyPhotoViewer footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.babyPhotoViewer header {
+  margin-bottom: 12px;
+}
+
+.babyPhotoViewer h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.babyPhotoViewer button {
+  min-height: 36px;
+  padding: 6px 12px;
+  border: 1px solid var(--color-line);
+  border-radius: 8px;
+  background: var(--color-white);
+  color: var(--color-muted);
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.babyPhotoViewer header button {
+  min-width: 36px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-size: 28px;
+}
+
+.babyPhotoViewer button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.babyPhotoViewer > img {
+  display: block;
+  width: 100%;
+  max-height: 65svh;
+  object-fit: contain;
+  border-radius: 8px;
+  background: var(--color-text);
+}
+
+.babyPhotoViewer footer {
+  margin-top: 14px;
+  font-size: 12px;
+}
+
+.babyAlbum :focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+@media (max-width: 1279px) {
+  .babyPhotoGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  .babyAlbum {
+    margin-top: 36px;
+    padding-block: 36px 32px;
+  }
+
+  .babyAlbumHeader p {
+    font-size: 13px;
+  }
+
+  .babyPhotoViewer {
+    padding: 12px;
+  }
+}
+
+@media (max-width: 639px) {
+  .babyPhotoGrid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    margin-top: 28px;
+  }
+
+  .babyPhotoCard {
+    gap: 14px;
+    padding: 14px;
+  }
+}
+
+.sharedMemories {
+  position: relative;
+  width: min(1440px, calc(100% - 2 * clamp(24px, 4vw, 64px)));
+  margin: 0 auto;
+  padding-block: 56px 24px;
+  background: var(--color-white);
+  scroll-margin-top: 24px;
+}
+
+.sharedMemoriesGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 40px;
+}
+
+.memoryPanel {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.memoryPanelHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 80px;
+}
+
+.memoryPanelHeader h2 {
+  margin: 0;
+  color: var(--color-text);
+  font-size: clamp(21px, 1.9vw, 27px);
+  font-weight: 650;
+  letter-spacing: -0.04em;
+  line-height: 1.4;
+  word-break: keep-all;
+}
+
+.memoryPanelHeader p {
+  margin: 8px 0 18px;
+  color: var(--color-muted);
+  font-size: 13px;
+  line-height: 1.6;
+  word-break: keep-all;
+}
+
+.travelMapCard {
+  flex: 1;
+  overflow: hidden;
+  padding: 20px;
+  border: 1px solid var(--color-line);
+  border-radius: 14px;
+  background: var(--color-white);
+}
+
+.travelMapCanvas {
+  position: relative;
+  width: min(100%, 360px);
+  margin: 0 auto;
+}
+
+.travelMapDrawing {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.travelMapLink {
+  display: block;
+  text-decoration: none;
+  cursor: zoom-in;
+}
+
+.travelMapOpen {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 12px;
+  color: var(--color-muted);
+  font-size: 12px;
+}
+
+.travelMapOpen svg {
+  width: 16px;
+  height: 16px;
+}
+
+.travelMapLink:hover .travelMapOpen {
+  color: var(--color-accent);
+}
+
+.travelMapPage {
+  width: min(1680px, 100%);
+  margin: 0 auto;
+  padding: 28px clamp(16px, 3vw, 48px) 40px;
+}
+
+.travelMapPageHeader {
+  padding: 32px 0 28px;
+  text-align: center;
+}
+
+.travelMapPageHeader h1 {
+  margin: 0;
+  font-size: clamp(26px, 3vw, 40px);
+  font-weight: 650;
+  line-height: 1.4;
+  letter-spacing: -0.035em;
+}
+
+.travelMapPageHeader p {
+  margin: 10px 0 0;
+  color: var(--color-muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.travelMapExplorer {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--color-line);
+  border-radius: 16px;
+  background: var(--color-white);
+}
+
+.travelMapToolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 20px 0;
+}
+
+.travelMapZoomControls {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.travelMapZoomControls button,
+.travelMapReset {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid var(--color-line);
+  border-radius: 9px;
+  background: var(--color-white);
+  color: var(--color-text);
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.travelMapZoomControls button {
+  font-size: 22px;
+  line-height: 1;
+}
+
+.travelMapZoomControls button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.travelMapZoomControls button:hover:not(:disabled),
+.travelMapReset:hover {
+  background: var(--color-cream);
+}
+
+.travelMapZoomControls output {
+  min-width: 68px;
+  color: var(--color-muted);
+  font-size: 12px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.travelMapHint {
+  margin: 12px 20px 16px;
+  color: var(--color-muted);
+  font-size: 12px;
+  line-height: 1.7;
+  word-break: keep-all;
+}
+
+.travelMapViewport {
+  height: clamp(460px, 76svh, 960px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  border-top: 1px solid var(--color-line);
+  background: var(--color-offwhite);
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-line) var(--color-offwhite);
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.travelMapDragging {
+  cursor: grabbing;
+}
+
+.travelMapSurface {
+  display: grid;
+  place-items: center;
+}
+
+.travelMapScaled {
+  flex-shrink: 0;
+}
+
+.travelMapDestinations {
+  margin-top: 28px;
+}
+
+.travelMapDestinations .travelMagnetList {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 320px));
+}
+
+.travelMapDestinations .travelMagnet[aria-pressed="true"] {
+  border-color: var(--color-accent);
+  background: var(--color-cream);
+}
+
+.travelMapPage :focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+.travelMapViewport:focus-visible {
+  outline-offset: -3px;
+}
+
+@media (max-width: 767px) {
+  .travelMapPage {
+    padding-top: 16px;
+  }
+
+  .travelMapToolbar {
+    padding: 12px 12px 0;
+  }
+
+  .travelMapHint {
+    margin-inline: 12px;
+  }
+
+  .travelMapViewport {
+    height: max(460px, 65svh);
+  }
+
+  .travelMapDestinations .travelMagnetList {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  }
+}
+
+.travelCollection {
+  margin-top: 18px;
+}
+
+.travelCollectionAccordion {
+  min-width: 0;
+  border: 1px solid var(--color-line);
+  border-radius: 12px;
+  background: var(--color-white);
+}
+
+.travelCollectionAccordion > summary {
+  padding: 16px;
+  border-radius: 11px;
+  list-style: none;
+  cursor: pointer;
+}
+
+.travelCollectionAccordion > summary::-webkit-details-marker {
+  display: none;
+}
+
+.travelCollectionAccordion > summary:hover {
+  background: var(--color-offwhite);
+}
+
+.travelCollectionAccordion > summary:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+.travelCollectionTitle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  color: var(--color-text);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+.travelCollectionTitle > span:first-child {
+  flex: 1;
+  min-width: 0;
+  word-break: keep-all;
+}
+
+.travelCollectionCount {
+  flex-shrink: 0;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: var(--color-cream);
+  color: var(--color-muted);
+  font-size: 11px;
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+}
+
+.travelCollectionChevron {
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  color: var(--color-muted);
+}
+
+.travelCollectionAccordion[open] .travelCollectionChevron {
+  transform: rotate(180deg);
+}
+
+.travelCollectionAccordion[open] > summary {
+  border-bottom: 1px solid var(--color-line);
+  border-radius: 11px 11px 0 0;
+}
+
+.travelCollectionBody {
+  padding: 14px;
+}
+
+@media (max-width: 479px) {
+  .travelCollectionAccordion > summary {
+    padding: 14px 12px;
+  }
+
+  .travelCollectionBody {
+    padding: 8px;
+  }
+
+  .travelCollectionBody .travelMagnet {
+    gap: 8px;
+    padding: 10px;
+  }
+}
+
+.travelMagnetList {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.travelMagnet {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--color-line);
+  border-radius: 10px;
+  background: var(--color-offwhite);
+  color: var(--color-text);
+  font: inherit;
+  text-align: left;
+  cursor: zoom-in;
+}
+
+.travelMagnet:hover {
+  background: var(--color-cream);
+}
+
+.travelMagnet > img {
+  flex-shrink: 0;
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+}
+
+.travelMagnetCopy {
+  display: grid;
+  flex: 1;
+  gap: 4px;
+}
+
+.travelMagnetCopy > span {
+  color: var(--color-muted);
+  font-size: 11px;
+}
+
+.travelMagnetCopy strong {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.travelMagnet > svg {
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  color: var(--color-muted);
+}
+
+.travelMagnetViewer {
+  width: min(600px, calc(100% - 32px));
+  max-height: 90svh;
+  padding: 24px;
+  border: 1px solid var(--color-line);
+  border-radius: 18px;
+  background: var(--color-offwhite);
+  color: var(--color-text);
+}
+
+.travelMagnetViewer::backdrop {
+  background: rgba(31, 31, 31, 0.65);
+  backdrop-filter: blur(4px);
+}
+
+.travelMagnetViewer header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.travelMagnetViewer header p {
+  margin: 0 0 4px;
+  color: var(--color-muted);
+  font-size: 12px;
+}
+
+.travelMagnetViewer h2 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.travelMagnetViewer header button {
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--color-line);
+  border-radius: 50%;
+  background: var(--color-white);
+  color: var(--color-text);
+  font: inherit;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.travelMagnetOriginal {
+  display: block;
+  width: 100%;
+  height: min(60svh, 520px);
+  object-fit: contain;
+}
+
+.wishCount {
+  flex-shrink: 0;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: var(--color-cream);
+  color: var(--color-text);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.wishCard {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 250px;
+  padding: 22px;
+  border: 1px solid var(--color-line);
+  border-radius: 14px;
+  background: var(--color-white);
+}
+
+.wishProgressLabel {
+  color: var(--color-muted);
+  font-size: 11px;
+}
+
+.wishProgress {
+  display: block;
+  appearance: none;
+  width: 100%;
+  height: 4px;
+  margin: 12px 0 18px;
+  overflow: hidden;
+  border: 0;
+  border-radius: 999px;
+  background: var(--color-line);
+  color: var(--color-accent);
+}
+
+.wishProgress::-webkit-progress-bar {
+  background: var(--color-line);
+}
+
+.wishProgress::-webkit-progress-value {
+  background: var(--color-accent);
+}
+
+.wishProgress::-moz-progress-bar {
+  background: var(--color-accent);
+}
+
+.wishEmpty {
+  display: grid;
+  flex: 1;
+  justify-items: center;
+  align-content: center;
+  padding: 16px 0 24px;
+  color: var(--color-accent);
+  text-align: center;
+}
+
+.wishEmpty svg {
+  width: 32px;
+  height: 32px;
+}
+
+.wishEmpty p {
+  margin: 12px 0 0;
+  color: var(--color-muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.wishList {
+  display: grid;
+  gap: 4px;
+  max-height: 320px;
+  overflow-y: auto;
+  margin: 0 0 14px;
+  padding: 0;
+  list-style: none;
+}
+
+.wishList li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-block: 3px;
+}
+
+.wishList label {
+  display: flex;
+  flex: 1;
+  align-items: flex-start;
+  gap: 10px;
+  min-width: 0;
+  padding-block: 8px;
+  cursor: pointer;
+}
+
+.wishList input {
+  flex-shrink: 0;
+  width: 17px;
+  height: 17px;
+  margin: 2px 0 0;
+  accent-color: var(--color-accent);
+}
+
+.wishList label span {
+  color: var(--color-muted);
+  font-size: 13px;
+  line-height: 1.6;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.wishDone label span {
+  color: var(--color-muted);
+  text-decoration: line-through;
+}
+
+.wishDelete {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  padding: 8px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--color-muted);
+  cursor: pointer;
+}
+
+.wishDelete svg {
+  width: 20px;
+  height: 20px;
+}
+
+.wishAdd {
+  display: flex;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.wishAdd input {
+  width: 0;
+  min-width: 0;
+  flex: 1;
+  min-height: 42px;
+  padding: 10px 12px;
+  border: 1px solid var(--color-line);
+  border-radius: 8px;
+  background: var(--color-white);
+  color: var(--color-muted);
+  font: inherit;
+  font-size: 12px;
+}
+
+.wishAdd button {
+  flex-shrink: 0;
+  min-width: 54px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--color-accent);
+  color: var(--color-text);
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.wishAdd button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.memoryStorageNote {
+  margin: 20px 0 0;
+  color: var(--color-muted);
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.memoryStorageError {
+  color: var(--color-text);
+  padding: 10px 12px;
+  border-left: 3px solid var(--color-accent);
+  background: var(--color-cream);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.sharedMemories :focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+@media (max-width: 767px) {
+  .sharedMemories {
+    padding-top: 36px;
+  }
+
+  .sharedMemoriesGrid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 36px;
+  }
+
+  .memoryPanelHeader {
+    gap: 12px;
+  }
+
+  .travelMapCard,
+  .wishCard {
+    padding: 20px;
+  }
+}
+
+.milestonesInner {
+  width: min(1440px, calc(100% - 2 * clamp(24px, 4vw, 64px)));
+  margin: 0 auto;
+}
+
+.milestonesHeading {
+  text-align: center;
+}
+
+.milestonesHeading h2 {
+  margin: 0;
+  color: var(--color-text);
+  font-size: clamp(25px, 2.2vw, 32px);
+  font-weight: 650;
+  line-height: 1.3;
+  letter-spacing: -0.035em;
+}
+
+.milestonesHeading p {
+  margin: 8px 0 0;
+  color: var(--color-muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.milestoneTimeline {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(16px, 2.4vw, 28px);
+  margin: 42px 0 0;
+  padding: 28px 0 0;
+  list-style: none;
+}
+
+.milestoneTimeline::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 100vw;
+  height: 1px;
+  transform: translateX(-50%);
+  background: var(--color-line);
+}
+
+.milestoneItem {
+  position: relative;
+  min-width: 0;
+}
+
+.milestoneItem::before {
+  content: '';
+  position: absolute;
+  z-index: 2;
+  top: -35px;
+  left: 50%;
+  width: 14px;
+  height: 14px;
+  border: 2px solid var(--color-accent);
+  border-radius: 50%;
+  transform: translateX(-50%);
+  background: var(--color-white);
+}
+
+.milestoneItem::after {
+  content: '';
+  position: absolute;
+  top: -28px;
+  left: 50%;
+  width: 1px;
+  height: 28px;
+  background: var(--color-line);
+}
+
+.milestoneCard {
+  position: relative;
+  height: 100%;
+  min-height: 184px;
+  padding: 20px;
+  border: 1px solid var(--color-line);
+  border-radius: 12px;
+  background: var(--color-white);
+}
+
+.milestoneCard time {
+  display: block;
+  color: var(--color-muted);
+  font-size: 12px;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+}
+
+.milestoneIcon {
+  display: block;
+  width: 34px;
+  height: 34px;
+  margin: 14px 0;
+  color: var(--color-accent);
+}
+
+.milestoneCard h3 {
+  margin: 0 0 6px;
+  color: var(--color-text);
+  font-size: 16px;
+  font-weight: 650;
+  line-height: 1.45;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.milestoneCard p {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 13px;
+  line-height: 1.65;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 767px) {
+  .milestones {
+    margin-top: 40px;
+    padding-block: 36px 40px;
+  }
+
+  .milestonesHeading p {
+    font-size: 13px;
+  }
+
+  .milestoneTimeline {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+    margin-top: 28px;
+    padding: 0 0 0 32px;
+  }
+
+  .milestoneTimeline::before {
+    top: 30px;
+    bottom: 0;
+    left: 6px;
+    width: 1px;
+    height: auto;
+    transform: none;
+  }
+
+  .milestoneItem::before {
+    top: 23px;
+    left: -26px;
+  }
+
+  .milestoneItem::after {
+    top: 30px;
+    left: -26px;
+    width: 26px;
+    height: 1px;
+  }
+
+  .milestoneCard {
+    min-height: 132px;
+    padding: 20px;
+  }
+
+  .milestoneIcon {
+    position: absolute;
+    top: 18px;
+    right: 18px;
+    width: 28px;
+    height: 28px;
+    margin: 0;
+  }
+
+  .milestoneCard h3 {
+    margin-top: 14px;
+  }
+}
+
