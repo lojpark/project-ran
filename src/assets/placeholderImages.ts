@@ -28,7 +28,7 @@ export type BannerImage = {
 
 export const placeholderImages: BannerImage[] = [
   {
-    src: '/main_01.png',
+    src: './main_01.png',
     alt: '두 사람이 함께 찍은 사진이 담긴 커플 등록증서',
     caption: {
       eyebrow: '01',
@@ -38,14 +38,14 @@ export const placeholderImages: BannerImage[] = [
     },
     story: {
       photos: [
-        { src: '/main_sub_01_01.jpeg', alt: '1월의 추억, 첫 번째 사진' },
-        { src: '/main_sub_01_02.jpeg', alt: '1월의 추억, 두 번째 사진' },
-        { src: '/main_sub_01_03.jpeg', alt: '1월의 추억, 세 번째 사진' },
+        { src: './main_sub_01_01.jpeg', alt: '1월의 추억, 첫 번째 사진' },
+        { src: './main_sub_01_02.jpeg', alt: '1월의 추억, 두 번째 사진' },
+        { src: './main_sub_01_03.jpeg', alt: '1월의 추억, 세 번째 사진' },
       ],
     },
   },
   {
-    src: '/main_02.jpeg',
+    src: './main_02.jpeg',
     alt: '2번 배너 사진',
     caption: {
       eyebrow: '02',
@@ -55,7 +55,7 @@ export const placeholderImages: BannerImage[] = [
     },
   },
   {
-    src: '/main_03.png',
+    src: './main_03.png',
     alt: '행궁동 성곽 앞에서 함께 찍은 사진',
     hasEmbeddedText: true,
     caption: {
@@ -66,16 +66,16 @@ export const placeholderImages: BannerImage[] = [
     },
     story: {
       photos: [
-        { src: '/main_sub_03_01.jpeg', alt: '3월의 추억, 첫 번째 사진' },
-        { src: '/main_sub_03_02.jpeg', alt: '3월의 추억, 두 번째 사진' },
-        { src: '/main_sub_03_03.jpeg', alt: '3월의 추억, 세 번째 사진' },
-        { src: '/main_sub_03_04.jpeg', alt: '3월의 추억, 네 번째 사진' },
-        { src: '/main_sub_03_05.jpeg', alt: '3월의 추억, 다섯 번째 사진' },
+        { src: './main_sub_03_01.jpeg', alt: '3월의 추억, 첫 번째 사진' },
+        { src: './main_sub_03_02.jpeg', alt: '3월의 추억, 두 번째 사진' },
+        { src: './main_sub_03_03.jpeg', alt: '3월의 추억, 세 번째 사진' },
+        { src: './main_sub_03_04.jpeg', alt: '3월의 추억, 네 번째 사진' },
+        { src: './main_sub_03_05.jpeg', alt: '3월의 추억, 다섯 번째 사진' },
       ],
     },
   },
   {
-    src: '/main_04.png',
+    src: './main_04.png',
     alt: '벚꽃이 핀 캠핑장에서 함께한 밤',
     hasEmbeddedText: true,
     caption: {
@@ -86,20 +86,20 @@ export const placeholderImages: BannerImage[] = [
     },
     story: {
       photos: [
-        { src: '/main_sub_04_01.jpeg', alt: '4월의 추억, 첫 번째 사진' },
-        { src: '/main_sub_04_02.jpeg', alt: '4월의 추억, 두 번째 사진' },
-        { src: '/main_sub_04_03.jpeg', alt: '4월의 추억, 세 번째 사진' },
-        { src: '/main_sub_04_04.jpeg', alt: '4월의 추억, 네 번째 사진' },
-        { src: '/main_sub_04_05.jpeg', alt: '4월의 추억, 다섯 번째 사진' },
-        { src: '/main_sub_04_06.jpeg', alt: '4월의 추억, 여섯 번째 사진' },
-        { src: '/main_sub_04_07.jpeg', alt: '4월의 추억, 일곱 번째 사진' },
-        { src: '/main_sub_04_08.jpeg', alt: '4월의 추억, 여덟 번째 사진' },
-        { src: '/main_sub_04_09.jpeg', alt: '4월의 추억, 아홉 번째 사진' },
+        { src: './main_sub_04_01.jpeg', alt: '4월의 추억, 첫 번째 사진' },
+        { src: './main_sub_04_02.jpeg', alt: '4월의 추억, 두 번째 사진' },
+        { src: './main_sub_04_03.jpeg', alt: '4월의 추억, 세 번째 사진' },
+        { src: './main_sub_04_04.jpeg', alt: '4월의 추억, 네 번째 사진' },
+        { src: './main_sub_04_05.jpeg', alt: '4월의 추억, 다섯 번째 사진' },
+        { src: './main_sub_04_06.jpeg', alt: '4월의 추억, 여섯 번째 사진' },
+        { src: './main_sub_04_07.jpeg', alt: '4월의 추억, 일곱 번째 사진' },
+        { src: './main_sub_04_08.jpeg', alt: '4월의 추억, 여덟 번째 사진' },
+        { src: './main_sub_04_09.jpeg', alt: '4월의 추억, 아홉 번째 사진' },
       ],
     },
   },
   {
-    src: '/main_05.jpeg',
+    src: './main_05.jpeg',
     alt: '행복이와 함께하는 특별한 두 번째 결혼기념일',
     caption: {
       eyebrow: '05',
@@ -109,7 +109,7 @@ export const placeholderImages: BannerImage[] = [
     },
   },
   {
-    src: '/main_06.png',
+    src: './main_06.png',
     alt: '6번 배너 사진',
     caption: {
       eyebrow: '06',
@@ -119,7 +119,7 @@ export const placeholderImages: BannerImage[] = [
     },
   },
   {
-    src: '/main_07.png',
+    src: './main_07.png',
     alt: '7번 배너 사진',
     caption: {
       eyebrow: '07',
@@ -129,7 +129,7 @@ export const placeholderImages: BannerImage[] = [
     },
   },
   {
-    src: '/main_08.png',
+    src: './main_08.png',
     alt: '8번 배너 사진',
     caption: {
       eyebrow: '08',
@@ -139,7 +139,7 @@ export const placeholderImages: BannerImage[] = [
     },
   },
   {
-    src: '/main_09.png',
+    src: './main_09.png',
     alt: '9번 배너 사진',
     caption: {
       eyebrow: '09',
@@ -149,16 +149,16 @@ export const placeholderImages: BannerImage[] = [
     },
     story: {
       photos: [
-        { src: '/main_sub_09_01.jpeg', alt: '9월의 추억, 커튼과 가랜드로 꾸민 차박 공간' },
-        { src: '/main_sub_09_02.jpeg', alt: '9월의 추억, 함께 즐긴 오락실 게임' },
-        { src: '/main_sub_09_03.jpeg', alt: '9월의 추억, 함께한 아침 식사' },
-        { src: '/main_sub_09_04.mp4', alt: '9월의 추억, 네 번째 기록 영상', type: 'video', poster: '/media/main_sub_09_04.jpg', playbackSrc: '/media/main_sub_09_04.mp4' },
-        { src: '/main_sub_09_05.mp4', alt: '9월의 추억, 다섯 번째 기록 영상', type: 'video', poster: '/media/main_sub_09_05.jpg', playbackSrc: '/media/main_sub_09_05.mp4' },
+        { src: './main_sub_09_01.jpeg', alt: '9월의 추억, 커튼과 가랜드로 꾸민 차박 공간' },
+        { src: './main_sub_09_02.jpeg', alt: '9월의 추억, 함께 즐긴 오락실 게임' },
+        { src: './main_sub_09_03.jpeg', alt: '9월의 추억, 함께한 아침 식사' },
+        { src: './main_sub_09_04.mp4', alt: '9월의 추억, 네 번째 기록 영상', type: 'video', poster: './media/main_sub_09_04.jpg', playbackSrc: './media/main_sub_09_04.mp4' },
+        { src: './main_sub_09_05.mp4', alt: '9월의 추억, 다섯 번째 기록 영상', type: 'video', poster: './media/main_sub_09_05.jpg', playbackSrc: './media/main_sub_09_05.mp4' },
       ],
     },
   },
   {
-    src: '/main_10.jpeg',
+    src: './main_10.jpeg',
     alt: '10번 배너 사진',
     caption: {
       eyebrow: '10',
@@ -168,7 +168,7 @@ export const placeholderImages: BannerImage[] = [
     },
   },
   {
-    src: '/main_11.jpeg',
+    src: './main_11.jpeg',
     alt: '11번 배너 사진',
     caption: {
       eyebrow: '11',
@@ -178,7 +178,7 @@ export const placeholderImages: BannerImage[] = [
     },
   },
   {
-    src: '/main_12.jpeg',
+    src: './main_12.jpeg',
     alt: '12번 배너 사진',
     caption: {
       eyebrow: '12',

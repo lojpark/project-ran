@@ -1,7 +1,7 @@
 // baby_월번호.확장자 파일을 public 폴더에 저장하고 해당 개월에 연결합니다.
 export const defaultBabyPhotos: Record<number, { src: string; name: string }> = {
-  1: { src: '/baby_01.png', name: 'baby_01.png' },
-  2: { src: '/baby_02.png', name: 'baby_02.png' },
+  1: { src: './baby_01.png', name: 'baby_01.png' },
+  2: { src: './baby_02.png', name: 'baby_02.png' },
 }
 
 // 개월별 카드에 표시할 짧은 문구입니다.
